@@ -1,0 +1,6 @@
+{
+  "name": "GMW Group of Companies",
+  "description": "Comprehensive tax, legal, corporate, and IT professional services in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
